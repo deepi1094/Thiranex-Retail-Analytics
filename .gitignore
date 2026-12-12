@@ -1,0 +1,12 @@
+# Dataset files
+data/raw/*.csv
+data/raw/*.gz
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.streamlit/secrets.toml
+
